@@ -1,23 +1,11 @@
-## What and why
+## What changes? · 改动
 
-<!-- One or two sentences. Link the issue it closes (Fixes #NNN). -->
+<!-- Link the issue. Use "Closes #123" only if the PR covers its full scope. -->
 
-## Related work
+## How did you check it? · 验证
 
-<!-- Link any related issues or PRs, especially overlapping ones.
-     If another PR does part of this, say so here so it is not duplicated. -->
+<!-- List commands, test counts and results. For UI changes, show the interaction with synthetic content. -->
 
-## How it was tested
+## What remains untested? · 未验证部分
 
-<!-- What you ran and on which platform (macOS / Windows / Linux).
-     Note anything you could not test. CI runs the same checks. -->
-
-## Checklist
-
-- [ ] `make ci` passes on my machine (CI runs the same checks; see CONTRIBUTING.md).
-- [ ] Tests cover the change, offline: fake provider, synthetic frames, no network, no real input.
-- [ ] No new dependency, or it is pinned to an exact version and the reason is in the PR.
-- [ ] No new network endpoint, telemetry or hosted service; anything local listens on loopback only.
-- [ ] Safety rules hold: dry run by default, Esc twice stops everything, secure text fields are never read,
-      sends, deletes, purchases, payments and credentials still ask first.
-- [ ] Docs updated for anything a user or contributor will notice.
+<!-- Mention any permission, data flow or provider changes. Remove private content and credentials. -->

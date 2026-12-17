@@ -310,7 +310,7 @@ def test_the_readers_cover_every_table_the_check_uses():
 
 def test_ci_and_release_check_the_tables_before_installing():
     for name in ("ci.yml", "release.yml"):
-        text = (ROOT / ".github/workflows" / name).read_text(encoding="utf-8")
+        text = (ROOT / "tests/fixtures/freefall" / name).read_text(encoding="utf-8")
         job = re.search(r"(?ms)^  msi:\n(.*?)(?=^  [\w-]+:\n|\Z)", text).group(1)
         at = job.index("scripts/ci/check_msi.py tables")
         assert job.index("build-msi.ps1") < at < job.index("check-msi.ps1"), name

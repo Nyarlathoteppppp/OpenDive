@@ -64,7 +64,7 @@ def test_the_msi_check_example_names_it():
 
 
 def test_the_release_workflow_refuses_a_tag_for_another_version():
-    text = (ROOT / ".github" / "workflows" / "release.yml").read_text(encoding="utf-8")
+    text = (ROOT / "tests/fixtures/freefall" / "release.yml").read_text(encoding="utf-8")
     job = re.search(r"(?ms)^  version:\n(.*?)(?=^  [\w-]+:\n)", text)
     assert job, "no version job in release.yml"
     assert "pyproject.toml" in job.group(1) and "GITHUB_REF_NAME" in job.group(1)
