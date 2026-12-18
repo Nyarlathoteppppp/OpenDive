@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "title": "OpenDive",
+  "plugins": [
+    {
+      "name": "dsh-opendive",
+      "title": "OpenDive",
+      "description": {
+        "en": "Pin steps from a chat above your Mac windows, check them off, and ask what remains.",
+        "zh": "把对话步骤放到 Mac 置顶清单。逐项勾选后，回到对话询问剩余步骤。"
+      },
+      "icon": "icon.svg",
+      "author": "Nyarlathoteppppp",
+      "keywords": [
+        "dsh-plugin",
+        "macos",
+        "opendive",
+        "checklist"
+      ],
+      "homepage": "https://github.com/Nyarlathoteppppp/OpenDive/tree/main/integrations/deepseek-harness",
+      "repository": {
+        "url": "https://github.com/Nyarlathoteppppp/OpenDive",
+        "directory": "integrations/deepseek-harness"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797558697,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Nyarlathoteppppp/OpenDive",
+            "commit": "fb728456a58baa00defd3b0d0f2db7dae4bcc923",
+            "path": "integrations/deepseek-harness"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
