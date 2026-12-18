@@ -18,7 +18,12 @@ struct HistoryView: View {
 
     static func filter(_ tasks: [TaskRecord], matching query: String) -> [TaskRecord] {
         let term = searchTerm(query)
-        return term.isEmpty ? tasks : tasks.filter { $0.title.localizedCaseInsensitiveContains(term) }
+        guard !term.isEmpty else { return tasks }
+        return tasks.filter { task in
+            task.title.localizedCaseInsensitiveContains(term)
+                || task.notes.contains { $0.localizedCaseInsensitiveContains(term) }
+                || task.steps.contains { $0.text.localizedCaseInsensitiveContains(term) }
+        }
     }
 
     var groups: [(String, [TaskRecord])] {
